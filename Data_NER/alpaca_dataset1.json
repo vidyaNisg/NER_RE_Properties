@@ -1,0 +1,176 @@
+[
+    {
+        "instruction": "Who are some of the rock stars of technology in the new world order being fashioned by artificial intelligence?",
+        "input": "",
+        "output": "Fei-Fei Li, Kaiming He, and Anima Anandkumar",
+        "text": "Scientists such as Fei-Fei Li, Kaiming He, and Anima Anandkumar have become the rock stars of technology, their research breakthroughs, institutional affiliations and career moves followed almost as closely as those of Silicon Valley's billionaire founders."
+    },
+    {
+        "instruction": "What is the ResNet architecture developed by Kaiming He?",
+        "input": "",
+        "output": "ResNet architecture transformed computer vision by making it possible to train much deeper neural networks",
+        "text": "He’s ResNet architecture transformed computer vision by making it possible to train much deeper neural networks,"
+    },
+    {
+        "instruction": "Who is the pioneer of Neural Operators?",
+        "input": "",
+        "output": "Anima Anandkumar",
+        "text": "IIT Madras Alum Anandkumar, a Caltech-Nvidia collaborator, is the pioneer of Neural Operators, a new class of AI techniques that can learn and simulate complex physical phenomena."
+    },
+    {
+        "instruction": "What is the most valuable resource in the contest for AI supremacy?",
+        "input": "",
+        "output": "Human intelligence",
+        "text": "The most valuable resource is no longer oil, gold or even the rare earth minerals needed to manufacture advanced electronics. It is human intelligence -- specifically, the ability to produce, attract and retain scientists of their ilk who are capable of building artificial intelligence."
+    },
+    {
+        "instruction": "What percentage of researchers accepted at NeurIPS 2025 received their undergraduate education in China?",
+        "input": "",
+        "output": "Nearly 60% of these leading researchers received their undergraduate education in China",
+        "text": "Nearly 60% of these leading researchers received their undergraduate education in China, compared with just 13% in the US."
+    },
+    {
+        "instruction": "What percentage of researchers working in the US in the study were educated in China or America?",
+        "input": "",
+        "output": "About 70% of the country's elite AI research workforce, which accounts for 35.7% educated in China and 34.5% educated in America",
+        "text": "Of the 3,514 leading researchers in the study working in the US, approximately 35.7% were educated in China and 34.5% in America. Together, they account for about 70% of the country's elite AI research workforce."
+    },
+    {
+        "instruction": "What percentage of Indian-educated AI researchers stayed in India?",
+        "input": "",
+        "output": "Only about 10% of the Indian-educated researchers stayed back in India",
+        "text": "While China educated more than 4,000 researchers in this elite cohort, India accounted for just 411. More strikingly, only about 10% of the Indian-educated researchers stayed back in India; roughly 370, or 90%, went abroad, overwhelmingly to the US."
+    },
+    {
+        "instruction": "What is the percentage of researchers who went abroad from India?",
+        "input": "",
+        "output": "Roughly 370, or 90%, went abroad",
+        "text": "More strikingly, only about 10% of the Indian-educated researchers stayed back in India; roughly 370, or 90%, went abroad, overwhelmingly to the US."
+    },
+    {
+        "instruction": "Who is the pioneer of Neural Operators?",
+        "input": "",
+        "output": "Anima Anandkumar",
+        "text": "IIT Madras Alum Anandkumar, a Caltech-Nvidia collaborator, is the pioneer of Neural Operators, a new class of AI techniques that can learn and simulate complex physical phenomena."
+    },
+    {
+        "instruction": "What percentage of global citations in computer science AI research did India achieve in 2023?",
+        "input": "",
+        "output": "6%",
+        "text": "But the gap is not simply about numbers. India's share of global citations in computer science AI research rose from approximately 3.2% in 2013 to 6% in 2023."
+    },
+    {
+        "instruction": "How many notable AI models were produced by US institutions in 2024?",
+        "input": "",
+        "output": "40",
+        "text": "US institutions produced 40 notable AI models in 2024, compared with 15 from China."
+    },
+    {
+        "instruction": "What is the share of granted AI patents held by China in 2023?",
+        "input": "",
+        "output": "70%",
+        "text": "In granted AI patents, China's share reached 70% in 2023, while India's remained negligible, according to a NITI Aayog own assessment."
+    },
+    {
+        "instruction": "How many computer science PhDs were produced in the US in 2023?",
+        "input": "",
+        "output": "2,874",
+        "text": "More tellingly, India produced just 621 computer science PhDs, compared with 2,874 in the US."
+    },
+    {
+        "instruction": "Who was detained by immigration authorities at Reagan National Airport?",
+        "input": "",
+        "output": "Eva Yi Xie",
+        "text": "The resulting climate of suspicion has broader implications for Chinese-born researchers, and it played out on Friday with the detention of Eva Yi Xie, a Chinese-born Princeton doctoral student and MIT graduate by immigration authorities at Reagan National Airport, an incident that sent shockwaves through academic circles."
+    },
+    {
+        "instruction": "What is the name of the Bengaluru-based company that has emerged as a serious effort in AI research?",
+        "input": "",
+        "output": "Sarvam",
+        "text": "That does not mean India has no homegrown models: Bengaluru-based Sarvam has emerged as a serious effort, with its more ambitious 30-billion and 105-billion-parameter models arriving in 2026, too late for the 2024 comparison."
+    },
+    {
+        "instruction": "How many computer science PhDs was India awarded in 2021?",
+        "input": "",
+        "output": "23,000",
+        "text": "India awarded around 23,000 in 2021."
+    },
+    {
+        "instruction": "What is the share of elite AI researchers among Indian institutions, according to the Carnegie study?",
+        "input": "",
+        "output": "declined by 2% between 2022 and 2025",
+        "text": "The Carnegie study found that India's share of elite AI researchers declined by two percent between 2022 and 2025."
+    },
+    {
+        "instruction": "What is the name of the university that topped the institutional rankings for producing elite AI researchers?",
+        "input": "",
+        "output": "Peking University",
+        "text": "China's Peking University, by contrast, topped the institutional rankings."
+    },
+    {
+        "instruction": "How many computer science PhDs was China awarded in 2022?",
+        "input": "",
+        "output": "53,000",
+        "text": "China awarded approximately 53,000 science and engineering doctorates in 2022, against 45,000 in the US in 2023."
+    },
+    {
+        "instruction": "What is the main reason for China's advantage?",
+        "input": "",
+        "output": "China's advantage reflects more than two decades of investment in mathematics, science and research institutions.",
+        "text": "China's advantage reflects more than two decades of investment in mathematics, science and research institutions, an effort diminished by an NYT report on Saturday that Beijing has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector."
+    },
+    {
+        "instruction": "What is the source of China's disadvantage?",
+        "input": "",
+        "output": "China's problem is home-grown – or home ",
+        "text": "China's problem is home-grown – or home "
+    },
+    {
+        "instruction": "Who is the target of Beijing's secret campaign?",
+        "input": "",
+        "output": "the country's companies",
+        "text": "Beijing has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector."
+    },
+    {
+        "instruction": "What sector is Beijing gathering intelligence on?",
+        "input": "",
+        "output": "the A.I. sector",
+        "text": "Beijing has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector."
+    },
+    {
+        "instruction": "How does New Delhi compare to China?",
+        "input": "",
+        "output": "New Delhi does not have the same issue as China.",
+        "text": "No such issues with New Delhi so far."
+    },
+    {
+        "instruction": "What is the main reason for China's disadvantage?",
+        "input": "",
+        "output": "China's disadvantage is home-grown",
+        "text": "China's problem is home-grown – or home "
+    },
+    {
+        "instruction": "What is the purpose of China's secret campaign?",
+        "input": "",
+        "output": "to gather intelligence",
+        "text": "Beijing has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector."
+    },
+    {
+        "instruction": "Is New Delhi facing the same issue as China?",
+        "input": "",
+        "output": "No",
+        "text": "No such issues with New Delhi so far."
+    },
+    {
+        "instruction": "What type of investment has China made?",
+        "input": "",
+        "output": "investment in mathematics, science and research institutions",
+        "text": "China's advantage reflects more than two decades of investment in mathematics, science and research institutions, an effort diminished by an NYT report on Saturday that Beijing has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector."
+    },
+    {
+        "instruction": "Who is running Beijing's secret campaign?",
+        "input": "",
+        "output": "Beijing",
+        "text": "Beijing has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector."
+    }
+]

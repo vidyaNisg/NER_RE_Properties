@@ -1,0 +1,579 @@
+[
+    {
+        "pages": [
+            1,
+            2
+        ],
+        "result": {
+            "entities": [
+                {
+                    "id": "E1",
+                    "text": "Mohamed Amir Yosef",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        1
+                    ],
+                    "evidence": [
+                        "Mohamed Amir Yosef"
+                    ]
+                },
+                {
+                    "id": "E2",
+                    "text": "Sandro Bauer",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        1
+                    ],
+                    "evidence": [
+                        "Sandro Bauer"
+                    ]
+                },
+                {
+                    "id": "E3",
+                    "text": "Johannes Hoffart",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        1
+                    ],
+                    "evidence": [
+                        "Johannes Hoffart"
+                    ]
+                },
+                {
+                    "id": "E4",
+                    "text": "Marc Spaniol",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        1
+                    ],
+                    "evidence": [
+                        "Marc Spaniol"
+                    ]
+                },
+                {
+                    "id": "E5",
+                    "text": "Gerhard Weikum",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        1
+                    ],
+                    "evidence": [
+                        "Gerhard Weikum"
+                    ]
+                },
+                {
+                    "id": "E6",
+                    "text": "Bob Dylan",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Bob Dylan"
+                    ]
+                },
+                {
+                    "id": "E7",
+                    "text": "Larry Page",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Larry Page"
+                    ]
+                },
+                {
+                    "id": "E8",
+                    "text": "Jimmy Page",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Jimmy Page"
+                    ]
+                },
+                {
+                    "id": "E9",
+                    "text": "YAGO",
+                    "type": "IDENTIFIER",
+                    "properties": {},
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "YAGO"
+                    ]
+                },
+                {
+                    "id": "E10",
+                    "text": "WordNet",
+                    "type": "IDENTIFIER",
+                    "properties": {},
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "WordNet"
+                    ]
+                },
+                {
+                    "id": "E11",
+                    "text": "Freebase",
+                    "type": "IDENTIFIER",
+                    "properties": {},
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Freebase"
+                    ]
+                }
+            ],
+            "relations": [
+                {
+                    "subject_id": "E6",
+                    "subject": "Bob Dylan",
+                    "relation": "BELONGS_TO",
+                    "object_id": "E12",
+                    "object": "Singer",
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Bob Dylan should be assigned labels of type Singer, Musician, Poet, etc."
+                    ]
+                },
+                {
+                    "subject_id": "E6",
+                    "subject": "Bob Dylan",
+                    "relation": "BELONGS_TO",
+                    "object_id": "E13",
+                    "object": "Musician",
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Bob Dylan should be assigned labels of type Singer, Musician, Poet, etc."
+                    ]
+                },
+                {
+                    "subject_id": "E6",
+                    "subject": "Bob Dylan",
+                    "relation": "BELONGS_TO",
+                    "object_id": "E14",
+                    "object": "Poet",
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Bob Dylan should be assigned labels of type Singer, Musician, Poet, etc."
+                    ]
+                },
+                {
+                    "subject_id": "E6",
+                    "subject": "Bob Dylan",
+                    "relation": "BELONGS_TO",
+                    "object_id": "E15",
+                    "object": "Person",
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "Each entity belongs to one or more lexical types associated with it."
+                    ]
+                },
+                {
+                    "subject_id": "E7",
+                    "subject": "Larry Page",
+                    "relation": "BELONGS_TO",
+                    "object_id": "E16",
+                    "object": "BusinessPerson",
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "nouns phrases such as “songwriter Dylan”, “Google founder Page”, or “rock legend Page” can be easily mapped to the entities Bob Dylan, Larry Page, and Jimmy Page if their respective types Singer, BusinessPerson, and Guitarist are available."
+                    ]
+                },
+                {
+                    "subject_id": "E8",
+                    "subject": "Jimmy Page",
+                    "relation": "BELONGS_TO",
+                    "object_id": "E17",
+                    "object": "Guitarist",
+                    "source_pages": [
+                        2
+                    ],
+                    "evidence": [
+                        "nouns phrases such as “songwriter Dylan”, “Google founder Page”, or “rock legend Page” can be easily mapped to the entities Bob Dylan, Larry Page, and Jimmy Page if their respective types Singer, BusinessPerson, and Guitarist are available."
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "pages": [
+            3,
+            4
+        ],
+        "result": {
+            "entities": [
+                {
+                    "id": "E1",
+                    "text": "Michelle Obama",
+                    "type": "PERSON",
+                    "properties": {},
+                    "source_pages": [
+                        4
+                    ],
+                    "evidence": [
+                        "Michelle Obama → http://yago-knowledge.org/resource/Michelle_Obama"
+                    ]
+                },
+                {
+                    "id": "E2",
+                    "text": "Sidley Austin",
+                    "type": "ORGANIZATION",
+                    "properties": {
+                        "organization_type": "Law Firm"
+                    },
+                    "source_pages": [
+                        4
+                    ],
+                    "evidence": [
+                        "Sidley Austin → http://yago-knowledge.org/resource/Sidley_Austin"
+                    ]
+                }
+            ],
+            "relations": [
+                {
+                    "subject_id": "E1",
+                    "subject": "Michelle Obama",
+                    "relation": "WORKS_FOR",
+                    "object_id": "E2",
+                    "object": "Sidley Austin",
+                    "source_pages": [
+                        4
+                    ],
+                    "evidence": [
+                        "In June 1989, Obama met [[Michelle Obama | Michelle Robinson]] when he was employed as a summer associate at the Chicago law firm of [[Sidley Austin]]."
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "pages": [
+            5,
+            6
+        ],
+        "result": {
+            "entities": [
+                {
+                    "id": "E1",
+                    "text": "HYENA",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        5,
+                        6
+                    ],
+                    "evidence": [
+                        "HYENA achieves very high F1 scores of around 94% for its 5 top-level types.",
+                        "HYENA significantly outperforms HOVY."
+                    ]
+                },
+                {
+                    "id": "E2",
+                    "text": "HOVY",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        5,
+                        6
+                    ],
+                    "evidence": [
+                        "HYENA significantly outperforms HOVY."
+                    ]
+                },
+                {
+                    "id": "E3",
+                    "text": "Wikipedia",
+                    "type": "DOCUMENT",
+                    "properties": {
+                        "document_type": "Wiki article"
+                    },
+                    "source_pages": [
+                        5,
+                        6
+                    ],
+                    "evidence": [
+                        "The results of our HYENA approach on Wikipedia are shown in Table 1."
+                    ]
+                },
+                {
+                    "id": "E4",
+                    "text": "BBN Pronoun Coreference Corpus",
+                    "type": "DOCUMENT",
+                    "properties": {
+                        "document_type": "Corpus"
+                    },
+                    "source_pages": [
+                        6
+                    ],
+                    "evidence": [
+                        "The BBN Pronoun Coreference and Entity Type Corpus consists of 2311 manually annotated documents."
+                    ]
+                },
+                {
+                    "id": "E5",
+                    "text": "FIGER-GOLD",
+                    "type": "DOCUMENT",
+                    "properties": {
+                        "document_type": "Dataset"
+                    },
+                    "source_pages": [
+                        6
+                    ],
+                    "evidence": [
+                        "The FIGER-GOLD dataset consists of 18 news reports from a university website, as well as local newspapers and specialized magazines."
+                    ]
+                },
+                {
+                    "id": "E6",
+                    "text": "LDC2005T33",
+                    "type": "IDENTIFIER",
+                    "properties": {},
+                    "source_pages": [
+                        5
+                    ],
+                    "evidence": [
+                        "Experiments are performed against ground truth coming from Wikipedia, the BBN Pronoun Coreference Corpus and Entity Type Corpus (LDC2005T33) and the FIGER-Gold dataset."
+                    ]
+                }
+            ],
+            "relations": []
+        }
+    },
+    {
+        "pages": [
+            7,
+            8
+        ],
+        "result": {
+            "entities": [
+                {
+                    "id": "E1",
+                    "text": "HYENA",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        7,
+                        8
+                    ],
+                    "evidence": [
+                        "HYENA exploits a large amount of training data and the gazetteer features derived from YAGO.",
+                        "HYENA outperformed state-of-the-art competitors even on their original datasets and improved efficiency of NED by reducing the search space."
+                    ]
+                },
+                {
+                    "id": "E2",
+                    "text": "AIDA",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "We conducted an extrinsic study on harnessing HYENA for NED, based on a state-of-the-art NED tool, AIDA by (Hoffart et al., 2011)."
+                    ]
+                },
+                {
+                    "id": "E3",
+                    "text": "CONLL 2003 NER dataset",
+                    "type": "DATASET",
+                    "properties": {},
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "We performed our experiment on the extended CoNLL 2003 NER dataset with manual entity annotations from (Hoffart et al., 2011)."
+                    ]
+                },
+                {
+                    "id": "E4",
+                    "text": "Freebase knowledge base",
+                    "type": "DATASET",
+                    "properties": {},
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "The method uses a rich set of features, including WordNet senses of noun-phrase head words in mention contexts. (Giuliano, 2009) proposed an SVD-based latent topic model with a semantic kernel that captures word proximities. The method was applied to a set of 21 different types; each mention is assigned to exactly one type."
+                    ]
+                },
+                {
+                    "id": "E5",
+                    "text": "LAWA",
+                    "type": "PROJECT",
+                    "properties": {},
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "This work is supported by the 7th Framework IST programme of the European Union through the focused research project (STREP) on Longitudinal Analytics of Web Archive data (LAWA) – contract no. 258105."
+                    ]
+                }
+            ],
+            "relations": [
+                {
+                    "subject_id": "E1",
+                    "subject": "HYENA",
+                    "relation": "USES_FEATURES_FROM",
+                    "object_id": "YAGO",
+                    "object": "GAZETTEER_FEATURES",
+                    "source_pages": [
+                        7
+                    ],
+                    "evidence": [
+                        "HYENA exploits a large amount of training data and the gazetteer features derived from YAGO."
+                    ]
+                },
+                {
+                    "subject_id": "E1",
+                    "subject": "HYENA",
+                    "relation": "OUTPERFORMS",
+                    "object_id": "STATE_OF_THE_ART_COMPETITORS",
+                    "object": "SOFTWARE",
+                    "source_pages": [
+                        7
+                    ],
+                    "evidence": [
+                        "HYENA outperformed state-of-the-art competitors even on their original datasets and improved efficiency of NED by reducing the search space."
+                    ]
+                },
+                {
+                    "subject_id": "E1",
+                    "subject": "HYENA",
+                    "relation": "BASED_ON",
+                    "object_id": "AIDA",
+                    "object": "SOFTWARE",
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "We conducted an extrinsic study on harnessing HYENA for NED, based on a state-of-the-art NED tool, AIDA by (Hoffart et al., 2011)."
+                    ]
+                },
+                {
+                    "subject_id": "E1",
+                    "subject": "HYENA",
+                    "relation": "PERFORMED_EXPERIMENT_ON",
+                    "object_id": "CONLL_2003_NER_DATASET",
+                    "object": "DATASET",
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "We performed our experiment on the extended CoNLL 2003 NER dataset with manual entity annotations from (Hoffart et al., 2011)."
+                    ]
+                },
+                {
+                    "subject_id": "E1",
+                    "subject": "HYENA",
+                    "relation": "APPLIED_TO_SET_OF",
+                    "object_id": "FREEBASE_KNOWLEDGE_BASE",
+                    "object": "DATASET",
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "The method uses a rich set of features, including WordNet senses of noun-phrase head words in mention contexts. (Giuliano, 2009) proposed an SVD-based latent topic model with a semantic kernel that captures word proximities. The method was applied to a set of 21 different types; each mention is assigned to exactly one type."
+                    ]
+                },
+                {
+                    "subject_id": "E1",
+                    "subject": "HYENA",
+                    "relation": "SUPPORTED_BY",
+                    "object_id": "LAWA_PROJECT",
+                    "object": "PROJECT",
+                    "source_pages": [
+                        8
+                    ],
+                    "evidence": [
+                        "This work is supported by the 7th Framework IST programme of the European Union through the focused research project (STREP) on Longitudinal Analytics of Web Archive data (LAWA) – contract no. 258105."
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "pages": [
+            9,
+            10
+        ],
+        "result": {
+            "entities": [
+                {
+                    "id": "E1",
+                    "text": "WordNet",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        9
+                    ],
+                    "evidence": [
+                        "Miller, G. A. (1995). Wordnet: A lexical database for english. Communications of the ACM, 38:39–41."
+                    ]
+                },
+                {
+                    "id": "E2",
+                    "text": "YAGO",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        10
+                    ],
+                    "evidence": [
+                        "Suchanek, F., Kasneci, G., and Weikum, G. (2007). YAGO: A core of semantic knowledge - unifying WordNet and Wikipedia. In Williamson, C. L., Zurko, M. E., and Patel-Schneider, Peter F. Shenoy, P. J., editors, In Proc. of the 16th International World Wide Web Conference (WWW '07), pages 697–706, Banff, Canada. ACM."
+                    ]
+                },
+                {
+                    "id": "E3",
+                    "text": "Liblinear",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        9
+                    ],
+                    "evidence": [
+                        "Fan, R.-E., Chang, K.-W., Hsieh, C.-J., Wang, X.-R., and Lin, C.-J. (2008). LIBLINEAR: A library for large linear classification. Journal of Machine Learning Research, 9:1871–1874."
+                    ]
+                },
+                {
+                    "id": "E4",
+                    "text": "YAGO2",
+                    "type": "SOFTWARE",
+                    "properties": {},
+                    "source_pages": [
+                        10
+                    ],
+                    "evidence": [
+                        "Hoffart, J., Suchanek, F., Berberich, K. and Weikum, G. (2012). YAGO2: A Spatially and Temporally Enhanced Knowledge Base from Wikipedia. Special issue of the Artificial Intelligence Journal 2012."
+                    ]
+                }
+            ],
+            "relations": []
+        }
+    }
+]

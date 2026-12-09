@@ -1,0 +1,44 @@
+[
+    {
+        "instruction": "How many AI-related technologies were launched by the Defence Minister?",
+        "input": "",
+        "output": "75",
+        "text": "Raksha Mantri (Defence Minister) of India, Shri Rajnath Singh, launched 75 AI related technologies at the AI in Defence (AIDef) symposium and exhibition."
+    },
+    {
+        "instruction": "What is the purpose of in-house algorithms developed by the Indian Army?",
+        "input": "",
+        "output": "To analyse inputs from various sensors in real-time",
+        "text": "The Hindu, a national newspaper in India, later reported that the Indian Army has ‘developed in-house algorithms to analyse in real-time the inputs coming from various sensors in the field, according to sources in the security establishment."
+    },
+    {
+        "instruction": "How many AI-powered smart surveillance systems have been deployed by the Army?",
+        "input": "",
+        "output": "Over 145",
+        "text": "Over 145 such assets, based on these solutions, have been deployed so far."
+    },
+    {
+        "instruction": "What is the purpose of the AI-powered smart surveillance systems?",
+        "input": "",
+        "output": "To handle heterogeneous inputs from devices such as pan-tilt-zoom (PTZ) cameras and handheld thermal imagers",
+        "text": "Quoting an anonymous source, the article also reports that ‘The Army has deployed several units of AI-powered smart surveillance systems in the northern and western borders. The system is capable of handling heterogeneous inputs from devices such as pan-tilt-zoom (PTZ) cameras and handheld thermal imagers.'"
+    },
+    {
+        "instruction": "What is the Indian Army's stance on regulating autonomous weapon systems?",
+        "input": "",
+        "output": "India does not support the negotiation of new international law to regulate the development and use of autonomous weapon systems",
+        "text": "India does not support the negotiation of new international law to regulate the development and use of autonomous weapon systems, and is reportedly investing in emerging technologies in the field of artificial intelligence for defence."
+    },
+    {
+        "instruction": "What is the impact of the AI-powered smart surveillance systems?",
+        "input": "",
+        "output": "It has considerably reduced the requirement of manual monitoring",
+        "text": "Quoting an anonymous source, the article also reports that ‘The Army has deployed several units of AI-powered smart surveillance systems in the northern and western borders. The system is capable of handling heterogeneous inputs from devices such as pan-tilt-zoom (PTZ) cameras and handheld thermal imagers. This has considerably reduced the requirement of manual monitoring.’"
+    },
+    {
+        "instruction": "What is the name of the Defence Minister who launched the AI technologies?",
+        "input": "",
+        "output": "Shri Rajnath Singh",
+        "text": "Raksha Mantri (Defence Minister) of India, Shri Rajnath Singh, launched 75 AI related technologies at the AI in Defence (AIDef) symposium and exhibition."
+    }
+]
