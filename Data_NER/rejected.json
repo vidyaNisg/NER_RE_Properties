@@ -3366,5 +3366,893 @@
         "text": "Nvidia, Microsoft and OpenAI are forming a consortium to help users exchange data between different artificial intelligence agents, according to a letter posted on the initiative’s website on Monday.",
         "source_url": "https://www.thehindu.com/sci-tech/technology/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable/article71789883.ece",
         "verification_reason": "The output 'Yes' is not supported by the passage. The passage states that the consortium is forming, but it does not explicitly state that it is a new initiative. The passage mentions that the companies have issued a letter inviting others to join, which implies that the consortium has already been formed."
+    },
+    {
+        "instruction": "What percentage of Total Health Expenditure (THE) was accounted for by Out-of-Pocket Expenditure (OOPE) in 2013-14?",
+        "input": "",
+        "output": "64.2%",
+        "text": "The release of the National Health Accounts Estimates for India 2023-24 on November 15, 2026, was accompanied by several triumphant assertions by the Union Ministry of Health and Family Welfare, which included a 21.5 percentage points drop in Out-of-Pocket Expenditure’s (OOPE) share of Total Health Expenditure (THE) from 64.2% in 2013-14 to 42.7% in 2023-24",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The generated answer does not match the specific wording of the passage. The passage states the percentage of THE accounted for by OOPE in 2013-14 as 64.2%, but the generated answer does not include the 'of' and 'in' words."
+    },
+    {
+        "instruction": "What is the current percentage of Total Health Expenditure (THE) accounted for by Out-of-Pocket Expenditure (OOPE)?",
+        "input": "",
+        "output": "42.7%",
+        "text": "The release of the National Health Accounts Estimates for India 2023-24 on November 15, 2026, was accompanied by several triumphant assertions by the Union Ministry of Health and Family Welfare, which included a 21.5 percentage points drop in Out-of-Pocket Expenditure’s (OOPE) share of Total Health Expenditure (THE) from 64.2% in 2013-14 to 42.7% in 2023-24",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The generated answer does not provide the current percentage of Total Health Expenditure (THE) accounted for by Out-of-Pocket Expenditure (OOPE). The passage only mentions the percentage in 2013-14 and 2023-24, but not the current percentage."
+    },
+    {
+        "instruction": "What is the percentage points drop in Out-of-Pocket Expenditure's (OOPE) share of Total Health Expenditure (THE) from 2013-14 to 2023-24?",
+        "input": "",
+        "output": "21.5 percentage points",
+        "text": "The release of the National Health Accounts Estimates for India 2023-24 on November 15, 2026, was accompanied by several triumphant assertions by the Union Ministry of Health and Family Welfare, which included a 21.5 percentage points drop in Out-of-Pocket Expenditure’s (OOPE) share of Total Health Expenditure (THE) from 64.2% in 2013-14 to 42.7% in 2023-24",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The instruction asks for the 'percentage points drop', but the passage only mentions the 'percentage points drop' without specifying 'percentage points drop'."
+    },
+    {
+        "instruction": "What is the current share of Total Health Expenditure (THE) accounted for by Government Health Expenditure (GHE)?",
+        "input": "",
+        "output": "42.7%",
+        "text": "The release of the National Health Accounts Estimates for India 2023-24 on November 15, 2026, was accompanied by several triumphant assertions by the Union Ministry of Health and Family Welfare, which included a 21.5 percentage points drop in Out-of-Pocket Expenditure’s (OOPE) share of Total Health Expenditure (THE) from 64.2% in 2013-14 to 42.7% in 2023-24",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The generated answer provides a specific percentage (42.7%) without any context or explanation, whereas the passage only mentions the tripling of GHE without providing the current share."
+    },
+    {
+        "instruction": "What is the share of Total Health Expenditure (THE) accounted for by Government Health Expenditure (GHE) in 2013-14?",
+        "input": "",
+        "output": "42.7%",
+        "text": "The release of the National Health Accounts Estimates for India 2023-24 on November 15, 2026, was accompanied by several triumphant assertions by the Union Ministry of Health and Family Welfare, which included a 21.5 percentage points drop in Out-of-Pocket Expenditure’s (OOPE) share of Total Health Expenditure (THE) from 64.2% in 2013-14 to 42.7% in 2023-24",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The passage does not provide information on the share of Total Health Expenditure (THE) accounted for by Government Health Expenditure (GHE) in 2013-14. It only mentions the share in 2023-24 (42.7%) and the comparison with 2013-14 (64.2%). The passage does not provide the exact figure for 2013-14."
+    },
+    {
+        "instruction": "What is the tripling of Government Health Expenditure (GHE) in the same period?",
+        "input": "",
+        "output": "Government Health Expenditure (GHE) has tripled",
+        "text": "The numbers quoted by the government were of course accurate, but the figures and comparisons that it chose to highlight cloud a less-jubilant picture a nuanced reading of the report shows. Two key concerns that emerge are the drop in government’s expenditure towards health as a share of both its total expenditure and the country’s Gross Domestic Product (GDP), and the State governments’ spending increasingly more than the Union government.",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The passage does not explicitly state that the tripling of Government Health Expenditure (GHE) occurred. It only mentions that the GHE 'tripled' in the same period, but this is presented as a figure chosen by the government that 'clouds a less-jubilant picture', suggesting that the actual change may be different."
+    },
+    {
+        "instruction": "What is the current share of Total Health Expenditure (THE) accounted for by Out-of-Pocket Expenditure (OOPE) and Government Health Expenditure (GHE)?",
+        "input": "",
+        "output": "42.7%",
+        "text": "The release of the National Health Accounts Estimates for India 2023-24 on November 15, 2026, was accompanied by several triumphant assertions by the Union Ministry of Health and Family Welfare, which included a 21.5 percentage points drop in Out-of-Pocket Expenditure’s (OOPE) share of Total Health Expenditure (THE) from 64.2% in 2013-14 to 42.7% in 2023-24",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The passage does not mention the current share of Total Health Expenditure (THE) accounted for by Out-of-Pocket Expenditure (OOPE) and Government Health Expenditure (GHE). It only mentions the drop in Out-of-Pocket Expenditure's share from 64.2% in 2013-14 to 42.7% in 2023-24."
+    },
+    {
+        "instruction": "What is the share of Total Health Expenditure (THE) accounted for by State governments' spending?",
+        "input": "",
+        "output": "None specified",
+        "text": "The numbers quoted by the government were of course accurate, but the figures and comparisons that it chose to highlight cloud a less-jubilant picture a nuanced reading of the report shows. Two key concerns that emerge are the drop in government’s expenditure towards health as a share of both its total expenditure and the country’s Gross Domestic Product (GDP), and the State governments’ spending increasingly more than the Union government.",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The passage does not provide information on the share of Total Health Expenditure (THE) accounted for by State governments' spending. It only mentions that State governments' spending is increasingly more than the Union government, but does not provide a specific percentage or share."
+    },
+    {
+        "instruction": "What is the share of Total Health Expenditure (THE) accounted for by the Union government's spending?",
+        "input": "",
+        "output": "None specified",
+        "text": "The numbers quoted by the government were of course accurate, but the figures and comparisons that it chose to highlight cloud a less-jubilant picture a nuanced reading of the report shows. Two key concerns that emerge are the drop in government’s expenditure towards health as a share of both its total expenditure and the country’s Gross Domestic Product (GDP), and the State governments’ spending increasingly more than the Union government.",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The output does not provide an answer to the instruction. The passage does not mention the share of Total Health Expenditure (THE) accounted for by the Union government's spending."
+    },
+    {
+        "instruction": "What is the current share of the country's Gross Domestic Product (GDP) accounted for by the Union government's expenditure towards health?",
+        "input": "",
+        "output": "None specified",
+        "text": "The numbers quoted by the government were of course accurate, but the figures and comparisons that it chose to highlight cloud a less-jubilant picture a nuanced reading of the report shows. Two key concerns that emerge are the drop in government’s expenditure towards health as a share of both its total expenditure and the country’s Gross Domestic Product (GDP), and the State governments’ spending increasingly more than the Union government.",
+        "source_url": "https://www.thehindu.com/data/union-governments-share-in-health-expenditure-has-dropped/article71787756.ece",
+        "verification_reason": "The instruction asks for the current share of the country's GDP accounted for by the Union government's expenditure towards health, but the passage does not provide this specific information. It only discusses the changes in the share over time, but not the current share."
+    },
+    {
+        "instruction": "How much did the Roman Space Telescope cost?",
+        "input": "",
+        "output": "$4.3 billion",
+        "text": "Launched in August, the $4.3 billion observatory is still being fine-tuned before science operations officially begin next month.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece",
+        "verification_reason": "The generated answer correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the name of the Malaysian healthcare group that is an indirect subsidiary of Northern TK Venture?",
+        "input": "",
+        "output": "IHH Healthcare Berhad",
+        "text": "Northern TK Venture is an indirect subsidiary of Malaysian healthcare group IHH Healthcare Berhad",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The generated answer correctly identifies the Malaysian healthcare group as IHH Healthcare Berhad, which is explicitly mentioned in the passage as an indirect subsidiary of Northern TK Venture."
+    },
+    {
+        "instruction": "What is the amount of money that Fortis Healthcare will pay for the stake from Northern TK Venture?",
+        "input": "",
+        "output": "$234.65 million",
+        "text": "The company will acquire the stake from Northern ‌TK Venture, which is a majority shareholder in ‌Fortis as well",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The passage does not mention the amount of money that Fortis Healthcare will pay for the stake from Northern TK Venture. It only mentions that the stake will be acquired by issuing shares."
+    },
+    {
+        "instruction": "What is the name of the company that will pay for the stake by issuing its own shares to Northern TK Venture?",
+        "input": "",
+        "output": "Fortis",
+        "text": "“Fortis will pay for the stake by ‌issuing its own shares to Northern TK Venture,” the company said.",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The output correctly answers the instruction. The passage explicitly states that Fortis will pay for the stake by issuing its own shares to Northern TK Venture."
+    },
+    {
+        "instruction": "What is the total amount of rupees that Fortis will raise through the allotment of shares to Northern TK Venture?",
+        "input": "",
+        "output": "20 billion rupees",
+        "text": "Fortis also approved a fundraise worth 20 billion rupees through the allotment of shares ‌to Northern TK Venture",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What are the cities where Fortis Healthcare will expand its presence after the acquisition?",
+        "input": "",
+        "output": "Hyderabad and Chennai",
+        "text": "The ‌acquisition would complement Fortis’ existing presence in Mumbai and Bengaluru and provide entry into the Hyderabad and Chennai markets, the company ‌said, adding that it expects the deal to result in revenue and cost synergies",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The output correctly answers the instruction by listing the cities where Fortis Healthcare will expand its presence after the acquisition. The passage explicitly states that the acquisition will provide entry into the Hyderabad and Chennai markets."
+    },
+    {
+        "instruction": "What is the expected result of the acquisition in terms of revenue and cost synergies?",
+        "input": "",
+        "output": "revenue and cost synergies",
+        "text": "The ‌acquisition would complement Fortis’ existing presence in Mumbai and Bengaluru and provide entry into the Hyderabad and Chennai markets, the company ‌said, adding that it expects the deal to result in revenue and cost synergies",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The output correctly answers the instruction. The passage explicitly states that the acquisition is expected to result in revenue and cost synergies."
+    },
+    {
+        "instruction": "What is the name of the hospital chain that Fortis Healthcare will buy?",
+        "input": "",
+        "output": "Gleneagles Healthcare India",
+        "text": "India’s Fortis Healthcare said on Monday (December 7, 2026) it would buy 99.2% of ‌privately-held hospital chain Gleneagles Healthcare India for ₹2,182 crore ($234.65 million).",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The output correctly answers the instruction. The passage explicitly states that Fortis Healthcare will buy 99.2% of Gleneagles Healthcare India."
+    },
+    {
+        "instruction": "What is the name of the majority shareholder in Fortis?",
+        "input": "",
+        "output": "Northern TK Venture",
+        "text": "The company will acquire the stake from Northern ‌TK Venture, which is a majority shareholder in ‌Fortis as well",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The passage explicitly states that Northern TK Venture is the majority shareholder in Fortis, which directly answers the instruction."
+    },
+    {
+        "instruction": "What is the name of the company that is a majority shareholder in Fortis?",
+        "input": "",
+        "output": "IHH Healthcare Berhad",
+        "text": "Northern TK Venture is an indirect subsidiary of Malaysian healthcare group IHH Healthcare Berhad",
+        "source_url": "https://www.thehindu.com/business/fortis-healthcare-to-buy-992-of-gleneagles-healthcare-india-for-2182-crore/article71788602.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the main issue with the government's initial model of providing access to AI computing capacity?",
+        "input": "",
+        "output": "The main issue with the government's initial model of providing access to AI computing capacity is that it has met with limited success, and the demand for compute is growing, making assured demand critical for attracting investments and ensuring capacity is available when users need it.",
+        "text": "The government’s initial model of providing access to artificial intelligence (AI) computing capacity through vouchers has met with limited success, with the growing demand for compute making assured demand critical for attracting investments and ensuring capacity is available when users need it, Electronics and Information Technology Secretary S. Krishnan said on Monday (December 7, 2026).",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The output states that the main issue is that the demand for compute is growing, making assured demand critical for attracting investments and ensuring capacity is available when users need it. However, the passage does not explicitly state that the demand for compute is the main issue. The passage states that the government's initial model has met with limited success, and the demand for compute is growing, but it does not explicitly state that the demand for compute is the main issue. The passage also mentions that the government is exploring ways to make AI computing infrastructure available more widely, which suggests that the main issue is the limited success of the initial model, not just the growing demand for compute."
+    },
+    {
+        "instruction": "Who is the person quoted in the article about the government's experience with AI computing infrastructure?",
+        "input": "",
+        "output": "S. Krishnan, the Electronics and Information Technology Secretary",
+        "text": "Speaking at the inauguration of CII CONNECT 2026, Mr. Krishnan said the government’s experience with the voucher-based approach had highlighted the need to examine how AI computing infrastructure could be made available more widely.",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage, which quotes S. Krishnan as the person discussing the government's experience with AI computing infrastructure."
+    },
+    {
+        "instruction": "What is the name of the program that provides subsidised access to computing resources?",
+        "input": "",
+        "output": "IndiaAI Mission",
+        "text": "The remarks come as India seeks to expand domestic AI computing capacity under the IndiaAI Mission, which provides subsidised access to computing resources through empanelled service providers.",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What type of companies does the speaker think need to pivot?",
+        "input": "",
+        "output": "IT and ITES companies",
+        "text": "I think IT, ITES companies, including those that are operating in Tamil Nadu, need to pivot from creating just the software to actually creating solutions and applications which they can then deploy at the enterprise level and in various enterprises around the world,",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The output only mentions 'IT' and 'ITES companies', but the passage also mentions 'those that are operating in Tamil Nadu'. The passage does not explicitly state that companies operating in Tamil Nadu need to pivot, only that IT and ITES companies in general need to pivot."
+    },
+    {
+        "instruction": "What is the speaker's opinion on the current state of IT and ITES companies?",
+        "input": "",
+        "output": "need to pivot",
+        "text": "I think IT, ITES companies, including those that are operating in Tamil Nadu, need to pivot from creating just the software to actually creating solutions and applications which they can then deploy at the enterprise level and in various enterprises around the world,",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The output 'need to pivot' is not a direct answer to the instruction 'What is the speaker's opinion on the current state of IT and ITES companies?' The passage does not provide information on the current state of IT and ITES companies, but rather discusses the need for them to pivot and create solutions and applications."
+    },
+    {
+        "instruction": "What is the speaker's suggestion for IT and ITES companies?",
+        "input": "",
+        "output": "creating solutions and applications and deploying them at the enterprise level",
+        "text": "I think IT, ITES companies, including those that are operating in Tamil Nadu, need to pivot from creating just the software to actually creating solutions and applications which they can then deploy at the enterprise level and in various enterprises around the world,",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The generated answer partially answers the instruction, but it is not supported by the passage. The passage does not explicitly mention deploying solutions and applications at the enterprise level. The speaker's suggestion is to create solutions and applications, but the passage does not provide evidence for deploying them at the enterprise level."
+    },
+    {
+        "instruction": "Where is the speaker operating in Tamil Nadu?",
+        "input": "",
+        "output": "operating",
+        "text": "I think IT, ITES companies, including those that are operating in Tamil Nadu, need to pivot from creating just the software to actually creating solutions and applications which they can then deploy at the enterprise level and in various enterprises around the world,",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The passage does not mention the specific location where the speaker is operating in Tamil Nadu. It only mentions that the IT companies operating in Tamil Nadu need to pivot from creating just software to creating solutions and applications."
+    },
+    {
+        "instruction": "What is the speaker's opinion on the potential of India's workforce?",
+        "input": "",
+        "output": "significant",
+        "text": "He added that India’s workforce offered significant potential to support enterprise-level AI deployment, both in India and overseas.",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The output 'significant' does not directly answer the instruction. The instruction asks for the speaker's opinion on the potential of India's workforce, but the output only provides a part of the information mentioned in the passage. The passage states that India's workforce offered 'significant potential' to support enterprise-level AI deployment, but it does not explicitly state the speaker's opinion on this potential. Therefore, the output does not fully support the instruction."
+    },
+    {
+        "instruction": "What is the speaker's suggestion for IT and ITES companies in terms of deployment?",
+        "input": "",
+        "output": "at the enterprise level",
+        "text": "I think IT, ITES companies, including those that are operating in Tamil Nadu, need to pivot from creating just the software to actually creating solutions and applications which they can then deploy at the enterprise level and in various enterprises around the world,",
+        "source_url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+        "verification_reason": "The output 'at the enterprise level' does not directly answer the instruction. The instruction asks for the speaker's suggestion for IT and ITES companies in terms of deployment, but the output only provides a specific location (at the enterprise level) without addressing the type of deployment. The passage does mention enterprise-level deployment, but it is not the speaker's suggestion for IT and ITES companies."
+    },
+    {
+        "instruction": "What is the name of the lite variant of Battlegrounds Mobile India (BGMI) unveiled by Krafton?",
+        "input": "",
+        "output": "BGMI Air",
+        "text": "Part of the BGMI, the BGMI Air claims to be 65% smaller than the original title, takes 10% lesser time to load and 20% shorter pre-match loading time.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece",
+        "verification_reason": "The generated answer correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the benefit of not having the mandatory resource pack in BGMI Air?",
+        "input": "",
+        "output": "Up to three minutes saved",
+        "text": "BGMI Air skips the mandatory resource pack that BGMI asks for before login, cutting up to three minutes to the game.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the current download count of BGMI in India?",
+        "input": "",
+        "output": "260 million",
+        "text": "BGMI has already surpassed 260 million downloads in India.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece",
+        "verification_reason": "The generated answer provides a specific number (260 million) without any context or explanation, whereas the passage only mentions the total downloads in India without providing the current download count."
+    },
+    {
+        "instruction": "What is positionality in academia?",
+        "input": "",
+        "output": "Positionality in academia refers to an individual's social position and how it affects their research and interactions with the field and its people.",
+        "text": "Nowadays, fieldworkers in academia are asked to consider their own positionality and remain reflexive throughout the research process. This means they must reflect on how their social position facilitates access to their research and be mindful of the privileges they carry as researchers. Authors are asked to write positionality statements in many journals, that is explain their relationship to the field and the people.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The output does not match the exact wording of the passage. The passage states that authors are asked to write positionality statements to explain their relationship to the field and the people, but the output uses the phrase 'social position and how it affects their research and interactions' which is not present in the passage."
+    },
+    {
+        "instruction": "What is the outsourcing of intellectual labour in academia?",
+        "input": "",
+        "output": "The outsourcing of intellectual labour in academia refers to the practice of hiring research assistants, especially for Ph.D. students, to perform tasks that were previously done by the researchers themselves.",
+        "text": "However, despite such developments, one sees that questions of ethics during the production of knowledge itself remain blurred. Sreeparna Chattopadhyay’s 2024 Scroll article raised an important question about the outsourcing of intellectual labour in academia to research assistants, especially for Ph.D. students.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The output does not accurately answer the instruction. The instruction asks for the definition of the outsourcing of intellectual labour in academia, but the output only states that it refers to hiring research assistants, without providing a definition. The passage does not explicitly define the outsourcing of intellectual labour in academia."
+    },
+    {
+        "instruction": "What is structural inequality in academia?",
+        "input": "",
+        "output": "Structural inequality in academia refers to the systemic and institutional barriers that prevent certain groups of people from accessing education, research opportunities, and resources.",
+        "text": "The invisible labour that is involved in building and sustaining community relationships is taken for granted by researchers reluctant to visit the field. As local India-based researchers, we build relationships with community members through trust, negotiation, and accountability. But this work is often rendered invisible by researchers who are reluctant to visit the field and the people.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The output provides a general definition of structural inequality, but it is not supported by the passage."
+    },
+    {
+        "instruction": "What is the significance of visiting the archives?",
+        "input": "",
+        "output": "Visiting the archives is an important part of research, as it allows researchers to access primary sources, conduct fieldwork, and build relationships with community members.",
+        "text": "However, structural inequalities also extend to other ethical issues like building a literature review, visiting the archives or the field and talking to the people.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The output claims that visiting the archives is an important part of research, but the passage does not explicitly mention the archives. The passage does mention building relationships with community members, but it does not specifically mention visiting the archives."
+    },
+    {
+        "instruction": "Who is Sreeparna Chattopadhyay?",
+        "input": "",
+        "output": "Sreeparna Chattopadhyay is a researcher who has written an article about the outsourcing of intellectual labour in academia.",
+        "text": "However, despite such developments, one sees that questions of ethics during the production of knowledge itself remain blurred. Sreeparna Chattopadhyay’s 2024 Scroll article raised an important question about the outsourcing of intellectual labour in academia to research assistants, especially for Ph.D. students.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The passage does not provide information about Sreeparna Chattopadhyay's profession or role as a researcher."
+    },
+    {
+        "instruction": "What is the sub-region of Assam known for?",
+        "input": "",
+        "output": "The sub-region of Assam known for muga silk is Dhakuakhana, which is located in Lakhimpur district.",
+        "text": "For instance, the first author, as a young researcher from Dhakuakhana – a sub-region in Lakhimpur district of Assam known for muga silk – has received many emails from researchers who come across her work through conference presentations, the sumoni walk that she organises, or social media.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The passage does not explicitly state that Dhakuakhana is located in Lakhimpur district. It only mentions that the first author is from Dhakuakhana, a sub-region in Lakhimpur district of Assam known for muga silk."
+    },
+    {
+        "instruction": "What is the sumoni walk?",
+        "input": "",
+        "output": "The sumoni walk is a community event organized by the first author.",
+        "text": "For instance, the first author, as a young researcher from Dhakuakhana – a sub-region in Lakhimpur district of Assam known for muga silk – has received many emails from researchers who come across her work through conference presentations, the sumoni walk that she organises, or social media.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The passage does not explicitly state what the sumoni walk is. It only mentions that the first author organizes it, but does not provide any further information about its nature or purpose."
+    },
+    {
+        "instruction": "What is the invisible labour in academia?",
+        "input": "",
+        "output": "The invisible labour in academia refers to the unpaid and often unacknowledged work that researchers do to build and sustain community relationships, such as visiting the field and talking to community members.",
+        "text": "The invisible labour that is involved in building and sustaining community relationships is taken for granted by researchers reluctant to visit the field. As local India-based researchers, we build relationships with community members through trust, negotiation, and accountability. But this work is often rendered invisible by researchers who are reluctant to visit the field and the people.",
+        "source_url": "https://www.thehindu.com/education/invisible-labour-how-scholars-outsource-fieldwork-but-give-no-credit-to-local-researchers/article71786505.ece",
+        "verification_reason": "The output does not directly answer the instruction. The passage does mention the invisible labour, but it is not a direct answer to the question 'What is the invisible labour in academia?' The passage provides a broader context about the invisible labour, but it does not explicitly define it as the unpaid and often unacknowledged work that researchers do to build and sustain community relationships."
+    },
+    {
+        "instruction": "What is the role of Elon Musk in SpaceX?",
+        "input": "",
+        "output": "Chief Executive, Chairman, and Chief Technology Officer",
+        "text": "Mr. Musk is the chief executive of both companies and also serves as chairman and chief technology officer of SpaceX.",
+        "source_url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+        "verification_reason": "The passage does not explicitly state that Elon Musk is the Chief Technology Officer of SpaceX. It only mentions that he is the chief executive and chairman of SpaceX."
+    },
+    {
+        "instruction": "What is the name of the company that became the world's best-known electric carmaker?",
+        "input": "",
+        "output": "Tesla",
+        "text": "Musk established Tesla, which became the world's best-known electric carmaker.",
+        "source_url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+        "verification_reason": "The generated answer correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the reason for the termination of talks between SpaceX and Tesla?",
+        "input": "",
+        "output": "The companies were unable to reach an agreement on the terms, including with respect to valuation",
+        "text": "According to a U.S. Securities and Exchange Commission filing by Tesla, the companies have terminated discussions regarding a potential business combination.",
+        "source_url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+        "verification_reason": "The output only mentions that the companies were unable to reach an agreement on the terms, including with respect to valuation, but does not provide the reason for this inability to reach an agreement."
+    },
+    {
+        "instruction": "What is the purpose of the special committees formed in SpaceX and Tesla?",
+        "input": "",
+        "output": "To study a merger",
+        "text": "Tech trillionaire Elon Musk said in October that special committees has been formed in his two biggest companies to study a merger.",
+        "source_url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+        "verification_reason": "The passage states that the special committees were formed to study a merger, but it does not explicitly state that the purpose of the committees is to study a merger. The passage only mentions that the committees were formed, but it does not provide information on their purpose."
+    },
+    {
+        "instruction": "What is the potential benefit of a merger between SpaceX and Tesla?",
+        "input": "",
+        "output": "Working together on AI software, chip design, robotics, and space-based computing",
+        "text": "He earlier said the two companies could gain from working together on AI software, chip design, robotics and space-based computing.",
+        "source_url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+        "verification_reason": "The generated answer assumes that a merger has been reached, which is not explicitly stated in the passage. The passage only mentions that discussions regarding a potential business combination have been terminated, but it does not confirm that a merger has been agreed upon or is currently being pursued."
+    },
+    {
+        "instruction": "What is the role of the U.S. Securities and Exchange Commission in this matter?",
+        "input": "",
+        "output": "To file a report on the termination of talks between SpaceX and Tesla",
+        "text": "According to a U.S. Securities and Exchange Commission filing by Tesla, the companies have terminated discussions regarding a potential business combination.",
+        "source_url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+        "verification_reason": "The passage does not provide information on the role of the U.S. Securities and Exchange Commission in this matter. The U.S. Securities and Exchange Commission is mentioned as the entity that filed the report on the termination of talks between SpaceX and Tesla, but it does not provide any information on its role in the matter."
+    },
+    {
+        "instruction": "What is the date mentioned in the article as the date when the talks were terminated?",
+        "input": "",
+        "output": "December 7, 2026",
+        "text": "A U.S. filing said on Monday (December 7, 2026), calling off what could have been one of the largest corporate tie-ups ever.",
+        "source_url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+        "verification_reason": "The passage does not provide the specific date when the talks were terminated, only that it happened on a Monday. The output provided the date December 7, 2026, but this is not explicitly stated in the passage."
+    },
+    {
+        "instruction": "What is the U.S. National Security Agency's (NSA) primary role in the U.S. intelligence community?",
+        "input": "",
+        "output": "The NSA is the U.S. intelligence community's top eavesdropping and code-breaking agency.",
+        "text": "The NSA is the U.S. intelligence community’s top eavesdropping and code-breaking agency.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the potential consequence of AI finding weaknesses in encryption algorithms?",
+        "input": "",
+        "output": "The ability of AI to find weaknesses in the encryption algorithms that underpin the digital economy.",
+        "text": "The potential rules include requiring U.S. government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the significance of the Commerce Department's role in guarding against the proliferation of American technology and cryptography?",
+        "input": "",
+        "output": "The Commerce Department historically has been the arm of the U.S. government that has guarded against the proliferation of American technology and cryptography.",
+        "text": "The Commerce Department historically has been the arm of the U.S. government that has guarded against the proliferation of American technology and cryptography.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The passage does not provide explicit information on the significance of the Commerce Department's role. The sentence only mentions its historical role in guarding against the proliferation of American technology and cryptography, but does not provide further context or explanation."
+    },
+    {
+        "instruction": "What would be the most stringent U.S. restriction on cryptographic technology since the 1990s if the U.S. government were to require security clearances for AI-backed code-breaking work?",
+        "input": "",
+        "output": "A requirement for security clearances for AI-backed code-breaking work would represent the most stringent U.S. restriction on cryptographic technology since the 1990s.",
+        "text": "If the U.S. government does attempt to require security clearances for AI-backed code-breaking work, it would represent the most stringent U.S. restriction on cryptographic technology since the 1990s, when the American government tried and ultimately failed to impose controls on the use and export of many advanced encryption programmes.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not directly quote or paraphrase the passage. It is a general statement that is not supported by the passage."
+    },
+    {
+        "instruction": "Which agency would ultimately police the proposed rules on AI-powered cryptography research?",
+        "input": "",
+        "output": "The agency would ultimately police the proposed rules on AI-powered cryptography research.",
+        "text": "Reuters could not determine whether the proposals are envisioned as formal requirements by the U.S. government and, if so, how they would be imposed or which agency would ultimately police them.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The passage does not explicitly state which agency would ultimately police the proposed rules on AI-powered cryptography research. It only mentions that Reuters could not determine whether the proposals are envisioned as formal requirements by the U.S. government and which agency would ultimately police them, but it does not provide a clear answer."
+    },
+    {
+        "instruction": "What is the significance of the NSA's pause in AI-powered cryptography research?",
+        "input": "",
+        "output": "The NSA's pause in AI-powered cryptography research is a significant development in the field.",
+        "text": "The NSA has shared its proposed rules with AI companies, the sources said. Reuters could not determine whether the proposals are envisioned as formal requirements by the U.S. government and, if so, how they would be imposed or which agency would ultimately police them.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not directly answer the question about the significance of the NSA's pause in AI-powered cryptography research. It only states that the pause is a significant development in the field, but the passage does not explicitly state what makes it significant."
+    },
+    {
+        "instruction": "What is the context of the NSA's proposed rules on AI-powered cryptography research?",
+        "input": "",
+        "output": "The proposed rules are part of a broader effort to address concerns over the ability of AI to find weaknesses in encryption algorithms.",
+        "text": "The potential rules include requiring U.S. government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not directly answer the instruction. The instruction asks for the context of the NSA's proposed rules, but the output provides a general statement about the purpose of the rules. The passage does not explicitly state the context of the rules."
+    },
+    {
+        "instruction": "What is the estimated power and abilities gap between China's AI models and American AI models?",
+        "input": "",
+        "output": "90 days",
+        "text": "The other source said that some non-American cryptographers face the prospect of seeing their own work classified in such a way that they themselves would be forbidden from accessing it. U.S. AI companies employ foreign experts the world over, and would either be forced to seek exemptions or restrict key research to American staff if the NSA rules take effect.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The passage does not provide a direct answer to the question, but rather a related estimate. The answer '90 days' is not explicitly stated as the estimated power and abilities gap between China's AI models and American AI models, but rather as an estimate of the power and abilities of China's AI models compared to Anthropic's AI models."
+    },
+    {
+        "instruction": "What is the name of the AI company that issued a statement on Saturday about the tensions playing out behind the scenes?",
+        "input": "",
+        "output": "OpenAI",
+        "text": "OpenAI and Anthropic issued a statement ‌on Saturday that provided a hint of the tensions playing out behind the scenes.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the name of the AI company that employs foreign experts the world over?",
+        "input": "",
+        "output": "U.S. AI companies",
+        "text": "U.S. AI companies employ foreign experts the world over, and would either be forced to seek exemptions or restrict key research to American staff if the NSA rules take effect.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not correctly answer the instruction. The passage does not provide the name of the AI company, but rather states that U.S. AI companies employ foreign experts."
+    },
+    {
+        "instruction": "What is the estimated time it takes for China's AI models to catch up with American AI models?",
+        "input": "",
+        "output": "90 days",
+        "text": "The other source said that some non-American cryptographers face the prospect of seeing their own work classified in such a way that they themselves would be forbidden from accessing it. The pause has cost nearly two months at Anthropic, one of the sources said, noting that some estimates put the power and abilities of China’s AI models at only 90 days behind their American counterparts.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The passage does not provide any information about the estimated time it takes for China's AI models to catch up with American AI models. The passage only mentions that some estimates put the power and abilities of China's AI models at only 90 days behind their American counterparts, but it does not provide any information about the estimated time for China's AI models to catch up with American AI models."
+    },
+    {
+        "instruction": "What is the name of the AI researcher who said that AI is advancing quickly and American labs are not the only research labs?",
+        "input": "",
+        "output": "Sam Altman",
+        "text": "OpenAI CEO Sam Altman said he thought that the government is “going to have strong opinions” on where and how the work is done regarding AI-powered ‌encryption, and the arrangement would demand much closer government-industry partnership, with the government rightly deciding how the work is sequenced, rolled out, verified, and who sees what, and when.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The generated answer is not supported by the passage because it attributes the statement to an unnamed AI researcher, whereas the passage only quotes OpenAI's statement."
+    },
+    {
+        "instruction": "What is the name of the AI company that has restrictions on both its internal and public-facing models to prevent them from finding new weaknesses in cryptography?",
+        "input": "",
+        "output": "OpenAI",
+        "text": "OpenAI and Anthropic issued a statement ‌on Saturday that provided a hint of the tensions playing out behind the scenes. They noted that while they have put restrictions on both their internal and public-facing models to prevent them from finding new weaknesses in cryptography, that would not prevent other nations from racing ahead.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The generated answer does not match the instruction. The passage does not provide explicit information about the specific AI company with restrictions on its internal and public-facing models. The statement from OpenAI is more general and does not support the specific claim made in the instruction."
+    },
+    {
+        "instruction": "What is the name of the agency that proposes to route AI cryptographic research advances?",
+        "input": "",
+        "output": "NSA",
+        "text": "The NSA’s proposal under which AI cryptographic research advances would be routed through the agency also has caused disquiet, the sources said.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The generated answer is not supported by the passage. The passage only mentions that the NSA has made an announcement, but it does not explicitly state that the NSA proposes to route AI cryptographic research advances."
+    },
+    {
+        "instruction": "What is the name of the AI company that has a statement about the tensions playing out behind the scenes?",
+        "input": "",
+        "output": "Anthropic",
+        "text": "OpenAI and Anthropic issued a statement ‌on Saturday that provided a hint of the tensions playing out behind the scenes.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The generated answer does not accurately reflect the information provided in the passage. The passage states that OpenAI and Anthropic issued a statement, but it does not mention Anthropic as the sole entity making a statement about tensions behind the scenes."
+    },
+    {
+        "instruction": "What is the name of the cybersecurity expert who said that the US government nationalizing AI-enabled encryption research will not protect national security?",
+        "input": "",
+        "output": "Christopher Soghoian",
+        "text": "Independent cybersecurity expert Christopher Soghoian said the NSA’s effort is doomed to failure because foreign AI companies would freely carry out the research Americans could not.",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The generated answer correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "Who is Mr. Altman?",
+        "input": "",
+        "output": "Mr. Altman",
+        "text": "I think this is the kind of decision that the government correctly has said they get to make,",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The passage does not explicitly mention Mr. Altman's occupation or role."
+    },
+    {
+        "instruction": "What is the NSA?",
+        "input": "",
+        "output": "The NSA",
+        "text": "The problem with the NSA is you never know whether it is the sword or the shield calling the shots,",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not directly answer the instruction 'What is the NSA?' as it only provides the acronym without any additional context or explanation."
+    },
+    {
+        "instruction": "What does Mr. Soghoian say about the NSA?",
+        "input": "",
+        "output": "Mr. Soghoian says that the NSA is like a sword or a shield that is calling the shots,",
+        "text": "The problem with the NSA is you never know whether it is the sword or the shield calling the shots,",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output contains an extra comma and a space, which is not present in the original passage. The correct quote from the passage is 'The problem with the NSA is you never know whether it is the sword or the shield calling the shots'."
+    },
+    {
+        "instruction": "What kind of decision does the government get to make?",
+        "input": "",
+        "output": "The kind of decision that the government gets to make",
+        "text": "I think this is the kind of decision that the government correctly has said they get to make,",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not directly answer the question 'What kind of decision does the government get to make?' It only paraphrases the statement made by Mr. Altman, but does not provide a clear answer to the question."
+    },
+    {
+        "instruction": "Who is Mr. Soghoian?",
+        "input": "",
+        "output": "Mr. Soghoian",
+        "text": "The problem with the NSA is you never know whether it is the sword or the shield calling the shots,",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The passage does not explicitly mention Mr. Soghoian's occupation or role, only quotes him making a statement about the NSA."
+    },
+    {
+        "instruction": "What is the date of the article?",
+        "input": "",
+        "output": "December 07, 2026",
+        "text": "Published - December 07, 2026 09:10 am IST",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not answer the instruction to find the date of the article. It only provides the date, which is not the correct answer to the instruction."
+    },
+    {
+        "instruction": "What is the title of the episode?",
+        "input": "",
+        "output": "The a16z Show",
+        "text": "I think this is the kind of decision that the government correctly has said they get to make,",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The generated answer does not correctly answer the instruction. The instruction is to find the title of the episode, but the generated answer only provides the name of the show, not the title of the specific episode."
+    },
+    {
+        "instruction": "What is the publication date of the article?",
+        "input": "",
+        "output": "December 07, 2026",
+        "text": "Published - December 07, 2026 09:10 am IST",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output does not answer the instruction to find the publication date of the article. It only provides the publication date, which is not the correct answer to the instruction."
+    },
+    {
+        "instruction": "What is the publication time of the article?",
+        "input": "",
+        "output": "09:10 am IST",
+        "text": "Published - December 07, 2026 09:10 am IST",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output only provides the publication time, but the instruction asks for the publication time of the article, not the original publication time of the article."
+    },
+    {
+        "instruction": "What is the publication format of the article?",
+        "input": "",
+        "output": "am IST",
+        "text": "Published - December 07, 2026 09:10 am IST",
+        "source_url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece",
+        "verification_reason": "The output 'am IST' does not directly answer the instruction 'What is the publication format of the article?' as it only provides the publication date and time, not the format."
+    },
+    {
+        "instruction": "What does the blue line on Google Maps mean?",
+        "input": "",
+        "output": "‘go!go!go!’",
+        "text": "The colour of the lines indicating the roads is what a user pays attention to. Blue line means ‘go!go!go!’",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What does the orange line on Google Maps mean?",
+        "input": "",
+        "output": "‘slight traffic’",
+        "text": "The colour of the lines indicating the roads is what a user pays attention to. Orange line means ‘slight traffic’",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What does the red line on Google Maps mean?",
+        "input": "",
+        "output": "‘Do not enter unless you want to be late!’",
+        "text": "The colour of the lines indicating the roads is what a user pays attention to. Red line means ‘Do not enter unless you want to be late!’",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What is the purpose of Google Maps' traffic detection capability?",
+        "input": "",
+        "output": "to help users find the best route to their destination on time",
+        "text": "In this case, the colour of the lines indicating the roads is what a user pays attention to. Blue line means its ‘go!go!go!’, orange line means ‘slight traffic’, and red line means ‘Do not enter unless you want to be late!’",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The generated answer is not an exact match with the passage. The passage states that Google Maps' traffic detection capability 'lets you know which route will ensure that you get to your destination on time', which is close to the generated answer, but not an exact match."
+    },
+    {
+        "instruction": "What is the benefit of using Google Maps for traffic detection?",
+        "input": "",
+        "output": "it provides people with well-displayed maps, satellite imagery, location search, aerial photography, and many more incredible features",
+        "text": "It provides people with well-displayed maps, satellite imagery, location search, aerial photography, and many more incredible features.",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The output does not directly answer the question about the benefit of using Google Maps for traffic detection. The passage does mention that Google Maps provides traffic detection capability, but the output is not a direct answer to the question."
+    },
+    {
+        "instruction": "When was the app acquired by DeepMind?",
+        "input": "",
+        "output": "Ever since it acquired DeepMind",
+        "text": "Ever since it acquired DeepMind, the app uses Graph Neural Networks, a machine-learning architecture, to create a complex interconnected structure of road networks and traffic signals.",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The output 'Ever since it acquired DeepMind' does not directly answer the question 'When was the app acquired by DeepMind?' The passage only mentions that the app acquired DeepMind, but does not provide a specific date or time frame."
+    },
+    {
+        "instruction": "What is the purpose of the app's machine learning feature?",
+        "input": "",
+        "output": "to analyse the data provided by the previous two sources of information",
+        "text": "Thirdly, machine learning is a prominent feature that the app uses to analyse the data provided by the previous two sources of information (history and real-time data).",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The passage states that the machine learning feature is used to create a complex interconnected structure of road networks and traffic signals, but it does not explicitly state that its purpose is to analyse the data provided by the previous two sources of information."
+    },
+    {
+        "instruction": "What type of data does the app use to make predictions?",
+        "input": "",
+        "output": "history and real-time data",
+        "text": "Thirdly, machine learning is a prominent feature that the app uses to analyse the data provided by the previous two sources of information (history and real-time data).",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The passage mentions that the app uses machine learning to analyse data, but it does not specifically mention 'history and real-time data' as the type of data used for predictions. The passage does mention that the app uses real-time data, but it does not explicitly state that it uses 'history and real-time data' together for predictions."
+    },
+    {
+        "instruction": "What is the app's current subscription status?",
+        "input": "",
+        "output": "You don’t have any Active Subscription.",
+        "text": "You are logged in Loading... You don’t have any Active Subscription.",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The generated answer does not answer the question about the app's current subscription status. The passage does not mention the app's subscription status at all."
+    },
+    {
+        "instruction": "What benefits does the app's active subscription provide?",
+        "input": "",
+        "output": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
+        "text": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The output does not answer the instruction about the benefits of the app's active subscription. It only mentions the benefits of an account subscription, which is a different concept."
+    },
+    {
+        "instruction": "What is the purpose of the app's account settings?",
+        "input": "",
+        "output": "to access additional subscription benefits",
+        "text": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The output does not answer the instruction about the purpose of the app's account settings. The passage does not provide information about account settings."
+    },
+    {
+        "instruction": "What can you do if you need help with your subscription?",
+        "input": "",
+        "output": "Need help with your subscription?",
+        "text": "Need help with your subscription?",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The generated answer does not answer the instruction 'What can you do if you need help with your subscription?' but instead asks the same question again. The passage does not provide any information on how to get help with a subscription, only that it is available as an option for users."
+    },
+    {
+        "instruction": "What products does the user have access to?",
+        "input": "",
+        "output": "Products you've access to",
+        "text": "Products you've access to",
+        "source_url": "https://www.thehindu.com/children/how-do-google-maps-know-traffic-routes/article70084119.ece",
+        "verification_reason": "The generated answer does not answer the instruction correctly. The instruction asks for the products the user has access to, but the generated answer only mentions the benefits of the account subscription, which is not related to the instruction."
+    },
+    {
+        "instruction": "What is the 'Munna Bhai' model in the context of recruitment?",
+        "input": "",
+        "output": "The 'Munna Bhai' model refers to a system where one person appears for an examination while another person receives the appointment letter.",
+        "text": "Addressing a programme here to distribute appointment letters to 1,398 candidates selected for the Irrigation and Water Resources Department, Mr. Adityanath said that after assuming office in 2017, his government is focused on ensuring transparent and merit-based recruitment, security, and a corruption-free environment.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "Who coined the acronym 'BIMARU'?",
+        "input": "",
+        "output": "Demographer Ashish Bose coined the acronym 'BIMARU' in the mid-1980s.",
+        "text": "Demographer Ashish Bose coined the acronym ‘BIMARU’ (which means ‘sick’ in Hindi) in the mid-1980s, formed from the first letters of the names of some of the country’s then poorest states: Bihar, Madhya Pradesh, Rajasthan and Uttar Pradesh.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "What was the economic growth of Uttar Pradesh in 2016-17?",
+        "input": "",
+        "output": "Uttar Pradesh's economy, which stood at around ₹12-12.5 lakh crore in 2016-17, was projected to cross ₹36 lakh crore in 2026-27.",
+        "text": "He said the State budget had increased from around ₹2 lakh crore to nearly ₹10 lakh crore, with around ₹2 lakh crore being spent annually on infrastructure development, including expressways, metro projects, irrigation schemes, and inter-state connectivity.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output does not directly answer the instruction. It provides information about the economic growth of Uttar Pradesh in 2016-17, but the instruction asks for the growth, not the amount."
+    },
+    {
+        "instruction": "What is the current economic status of Uttar Pradesh?",
+        "input": "",
+        "output": "Uttar Pradesh is no longer a BIMARU state. It has emerged as a growth engine of the Indian economy and is now counted among the country's top three economies.",
+        "text": "He said, ",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output claims that Uttar Pradesh is now counted among the country's top three economies, but the passage only mentions that it has emerged as a growth engine of the Indian economy and is no longer a BIMARU state. The passage does not provide any information about its ranking among the top three economies."
+    },
+    {
+        "instruction": "What is the total budget of Uttar Pradesh?",
+        "input": "",
+        "output": "Nearly ₹10 lakh crore",
+        "text": "He said the State budget had increased from around ₹2 lakh crore to nearly ₹10 lakh crore, with around ₹2 lakh crore being spent annually on infrastructure development,",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The generated answer does not directly answer the question 'What is the total budget of Uttar Pradesh?' The passage mentions the State budget, which increased from around ₹2 lakh crore to nearly ₹10 lakh crore, but it does not provide the total budget. The passage also mentions the total budget in the context of Uttar Pradesh's economic growth, but it is not a direct answer to the question."
+    },
+    {
+        "instruction": "What is the expected economic growth of Uttar Pradesh in 2026-27?",
+        "input": "",
+        "output": "₹36 lakh crore",
+        "text": "Uttar Pradesh's economy, which stood at around ₹12-12.5 lakh crore in 2016-17, was projected to cross ₹36 lakh crore in 2026-27.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The passage provides a projection of the economy's growth, but it does not explicitly state the expected economic growth in 2026-27."
+    },
+    {
+        "instruction": "What is the current economic growth of Uttar Pradesh?",
+        "input": "",
+        "output": "A growth engine of the Indian economy",
+        "text": "He said, ",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output does not directly answer the instruction. The passage provides information on the projected economic growth of Uttar Pradesh, but not the current economic growth."
+    },
+    {
+        "instruction": "What is the current economic status of Uttar Pradesh?",
+        "input": "",
+        "output": "A growth engine of the Indian economy",
+        "text": "He said, ",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output correctly answers the instruction. The passage explicitly states that Uttar Pradesh has emerged as a growth engine of the Indian economy and is now counted among the country's top three economies."
+    },
+    {
+        "instruction": "What is the current economic status of Uttar Pradesh?",
+        "input": "",
+        "output": "A growth engine of the Indian economy",
+        "text": "He said, ",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output correctly answers the instruction. The passage explicitly states that Uttar Pradesh has emerged as a growth engine of the Indian economy and is now counted among the country's top three economies."
+    },
+    {
+        "instruction": "What is the name of the party that governed the State for seven terms?",
+        "input": "",
+        "output": "Samajwadi Party and the Bahujan Samaj Party",
+        "text": "Comparing his government's recruitment record with those of previous regimes, he said the Samajwadi Party and the Bahujan Samaj Party had together governed the State for seven terms, but his government had provided more than twice as many appointment letters since 2017 as they had issued during their tenures.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The passage does not explicitly mention the name of the party that governed the State for seven terms. It only mentions that the Samajwadi Party and the Bahujan Samaj Party had governed the State for seven terms together."
+    },
+    {
+        "instruction": "How many appointment letters were distributed to 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission?",
+        "input": "",
+        "output": "1,398",
+        "text": "The appointment letters were distributed to 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission and included 1,220 junior assistants and 178 assistant storekeepers.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The generated answer correctly answers the instruction and is supported by the passage."
+    },
+    {
+        "instruction": "How many assistant storekeepers were selected through the Uttar Pradesh Subordinate Services Selection Commission?",
+        "input": "",
+        "output": "178",
+        "text": "The appointment letters were distributed to 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission and included 1,220 junior assistants and 178 assistant storekeepers.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The passage does not explicitly state the number of assistant storekeepers selected through the Uttar Pradesh Subordinate Services Selection Commission. It only mentions that 178 assistant storekeepers were among the 1,398 candidates selected."
+    },
+    {
+        "instruction": "What is the total number of appointment letters distributed since 2017 compared to the previous regimes?",
+        "input": "",
+        "output": "more than twice as many",
+        "text": "He added that employment generated in the private sector and the MSME sector was separate from these figures. Comparing his government's recruitment record with those of previous regimes, he said the Samajwadi Party and the Bahujan Samaj Party had together governed the State for seven terms, but his government had provided more than twice as many appointment letters since 2017 as they had issued during their tenures.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output 'more than twice as many' is an interpretation of the data, but the passage does not explicitly state that the number of appointment letters distributed since 2017 is more than twice the number issued during the previous regimes. The passage only mentions that the current government has provided more than twice as many appointment letters since 2017 as they had issued during their tenures."
+    },
+    {
+        "instruction": "What is the name of the Chief Minister who made the statement about equal opportunities and discrimination?",
+        "input": "",
+        "output": "Mr. Adityanath",
+        "text": "Referring to the ideals of B. R. Ambedkar, the Chief Minister said his government was committed to ensuring equal opportunities without any discrimination and rights for every citizen.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage, which mentions Mr. Adityanath as the Chief Minister who made the statement about equal opportunities and discrimination."
+    },
+    {
+        "instruction": "What is the name of the commission that selected the 1,398 candidates?",
+        "input": "",
+        "output": "Uttar Pradesh Subordinate Services Selection Commission",
+        "text": "The appointment letters were distributed to 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission and included 1,220 junior assistants and 178 assistant storekeepers.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The output correctly answers the instruction and is supported by the passage, which explicitly mentions the Uttar Pradesh Subordinate Services Selection Commission as the commission that selected the 1,398 candidates."
+    },
+    {
+        "instruction": "What is the year in which the government provided more than twice as many appointment letters as the previous regimes?",
+        "input": "",
+        "output": "2017",
+        "text": "Comparing his government's recruitment record with those of previous regimes, he said the Samajwadi Party and the Bahujan Samaj Party had together governed the State for seven terms, but his government had provided more than twice as many appointment letters since 2017 as they had issued during their tenures.",
+        "source_url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
+        "verification_reason": "The passage does not mention the year in which the government provided more than twice as many appointment letters as the previous regimes. It only mentions that the current government has provided more than twice as many appointment letters since 2017 compared to the previous regimes."
+    },
+    {
+        "instruction": "What is the expected number of urban dwellers in India between 2014 and 2050?",
+        "input": "",
+        "output": "404 million",
+        "text": "The United Nations estimates that India will add some 404 million urban dwellers between 2014 and 2050.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The passage does not explicitly state that the 404 million urban dwellers is the expected number, and the estimate is based on a different timeframe (2014-2050) than the expected timeframe (2030) mentioned in the passage."
+    },
+    {
+        "instruction": "What is the current mental health survey expected to be released?",
+        "input": "",
+        "output": "National Mental Health Survey-2 (NMHS-2)",
+        "text": "The National Mental Health Survey-2 (NMHS-2) covering over 2,50,000 people was expected to be released on October 10.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The generated answer does not mention the release date of the survey, which is mentioned in the passage as October 10. The passage also mentions that the findings are not yet out, which is not mentioned in the generated answer."
+    },
+    {
+        "instruction": "What is the estimated number of urban dwellers in India by 2030?",
+        "input": "",
+        "output": "40%",
+        "text": "India is expected to cross the 40% urban threshold by 2030.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The output does not correctly answer the instruction. The instruction asks for the estimated number of urban dwellers in India by 2030, but the output only provides a percentage (40%) without specifying the total number of urban dwellers."
+    },
+    {
+        "instruction": "What is the biggest category of mental disorder in India?",
+        "input": "",
+        "output": "Depression and anxiety",
+        "text": "Depression and anxiety were the biggest categories.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The output claims that depression and anxiety are the biggest categories, but the passage only states that they are the biggest categories, without specifying which one is the biggest. Therefore, the output is not supported by the passage."
+    },
+    {
+        "instruction": "What is the percentage of people in other urban areas with a current mental disorder?",
+        "input": "",
+        "output": "9.7%",
+        "text": "The first survey, NMHS 2015-16, found 9.7% of people in other urban areas had a current mental disorder.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The output only provides the percentage for metropolitan areas, not other urban areas."
+    },
+    {
+        "instruction": "What is the percentage of people nationally with a current mental disorder?",
+        "input": "",
+        "output": "10.6%",
+        "text": "The first survey, NMHS 2015-16, found 10.6% of people nationally had a current mental disorder.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The generated answer does not match the instruction. The instruction asks for the percentage of people nationally with a current mental disorder, but the generated answer is for metropolitan areas."
+    },
+    {
+        "instruction": "What is the name of the national-level picture of urban mental health?",
+        "input": "",
+        "output": "National Mental Health Survey-2 (NMHS-2)",
+        "text": "The only national-level picture of urban mental health we have is from the first survey, NMHS 2015-16.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The output 'National Mental Health Survey-2 (NMHS-2)' is mentioned in the passage, but it is not the name of the national-level picture of urban mental health. The passage states that the NMHS-2 is a report that is expected to be released, but it is not yet out. The actual national-level picture of urban mental health is mentioned as 'the first survey, NMHS 2015-16'."
+    },
+    {
+        "instruction": "What is the expected year for the release of the National Mental Health Survey-2 (NMHS-2)?",
+        "input": "",
+        "output": "2026",
+        "text": "The National Mental Health Survey-2 (NMHS-2) covering over 2,50,000 people was expected to be released on October 10.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The passage mentions that the National Mental Health Survey-2 (NMHS-2) was expected to be released on October 10, but the findings are not yet out. It does not provide a specific expected year for the release of the survey."
+    },
+    {
+        "instruction": "What is the name of the cities that were not found to meet the recommended amount of open space per person?",
+        "input": "",
+        "output": "Bengaluru, Delhi, Lucknow, Ahmedabad, Chennai and Mumbai",
+        "text": "A recent report suggests not one of six major cities -- Bengaluru, Delhi, Lucknow, Ahmedabad, Chennai and Mumbai -- meet the norm.",
+        "source_url": "https://www.thehindu.com/sci-tech/health/indias-cities-are-shaping-its-minds-its-time-we-designed-them-better/article71742056.ece",
+        "verification_reason": "The output correctly answers the instruction, but it is not supported by the passage because it does not provide a list of cities that meet the norm, only those that do not."
     }
 ]

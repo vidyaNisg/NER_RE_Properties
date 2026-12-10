@@ -1276,5 +1276,275 @@
         "input": "",
         "output": "Howard Lutnick",
         "text": "Lutnick has come under scrutiny for overseeing the approval of sales of Nvidia’s coveted chips to Chinese companies."
+    },
+    {
+        "instruction": "What is the name of NASA's newest space telescope?",
+        "input": "",
+        "output": "Roman Space Telescope",
+        "text": "NASA's newest space telescope is revealing the grandeur and vastness of the universe like never before."
+    },
+    {
+        "instruction": "What is a nebulas?",
+        "input": "",
+        "output": "brilliant star-forming regions",
+        "text": "Among the seven images presented at the American Geophysical Union’s annual meeting in San Francisco: brilliant star-forming regions known as nebulas..."
+    },
+    {
+        "instruction": "What is the Large Magellanic Cloud?",
+        "input": "",
+        "output": "a sidekick galaxy to our own Milky Way",
+        "text": "Among the seven images presented at the American Geophysical Union’s annual meeting in San Francisco: brilliant star-forming regions known as nebulas and the Large Magellanic Cloud..."
+    },
+    {
+        "instruction": "Who is the science mission chief of NASA?",
+        "input": "",
+        "output": "Nicky Fox",
+        "text": "If this isn’t the way to share joy with the world, I don’t know what is,"
+    },
+    {
+        "instruction": "What is the percentage of Gleneagles Healthcare India that Fortis Healthcare will buy?",
+        "input": "",
+        "output": "99.2%",
+        "text": "India’s Fortis Healthcare said on Monday (December 7, 2026) it would buy 99.2% of ‌privately-held hospital chain Gleneagles Healthcare India for ₹2,182 crore ($234.65 million)."
+    },
+    {
+        "instruction": "What is the IndiaAI Mission?",
+        "input": "",
+        "output": "The IndiaAI Mission is a program that provides subsidised access to computing resources through empanelled service providers.",
+        "text": "The remarks come as India seeks to expand domestic AI computing capacity under the IndiaAI Mission, which provides subsidised access to computing resources through empanelled service providers."
+    },
+    {
+        "instruction": "How many compute service providers have been empanelled under the IndiaAI Mission?",
+        "input": "",
+        "output": "15",
+        "text": "According to data provided by the Ministry in Parliament in August this year, 15 compute service providers had been empanelled under the IndiaAI Mission, while 237 projects had been approved for subsidised access to computing resources."
+    },
+    {
+        "instruction": "What is the main reason for the slow pace of AI adoption at the enterprise level?",
+        "input": "",
+        "output": "Companies' reluctance to share proprietary data or move it to cloud platforms because of commercial confidentiality and cybersecurity concerns.",
+        "text": "Mr. Krishnan also flagged the slow pace of AI adoption at the enterprise level, saying that the rollout remained limited despite the growing use of AI by individual employees. He attributed this, among other factors, to companies’ reluctance to share proprietary data or move it to cloud platforms because of commercial confidentiality and cybersecurity concerns."
+    },
+    {
+        "instruction": "What is the opportunity presented by the limited adoption of AI at the enterprise level?",
+        "input": "",
+        "output": "For Indian IT and IT-enabled services companies to move beyond developing software and focus on building AI-based solutions and applications that could be deployed by enterprises.",
+        "text": "He said the limited adoption presented an opportunity for Indian IT and IT-enabled services companies to move beyond developing software and focus on building AI-based solutions and applications that could be deployed by enterprises."
+    },
+    {
+        "instruction": "How many GPU hours have been sanctioned under the IndiaAI Mission?",
+        "input": "",
+        "output": "93.18 lakh",
+        "text": "According to data provided by the Ministry in Parliament in August this year, 15 compute service providers had been empanelled under the IndiaAI Mission, while 237 projects had been approved for subsidised access to computing resources, with 93.18 lakh GPU hours sanctioned."
+    },
+    {
+        "instruction": "What is the name of the event where S. Krishnan made his remarks?",
+        "input": "",
+        "output": "CII CONNECT 2026",
+        "text": "Speaking at the inauguration of CII CONNECT 2026, Mr. Krishnan said the government’s experience with the voucher-based approach had highlighted the need to examine how AI computing infrastructure could be made available more widely."
+    },
+    {
+        "instruction": "Who is willing to share the Centre's experience with the Tamil Nadu government to help expand publicly provided AI computing facilities?",
+        "input": "",
+        "output": "The Centre",
+        "text": "He said this was an area that needed further exploration and offered to share the Centre’s experience with the Tamil Nadu government to help expand publicly provided AI computing facilities at the State level."
+    },
+    {
+        "instruction": "Where does the speaker think India's workforce can support enterprise-level AI deployment?",
+        "input": "",
+        "output": "both in India and overseas",
+        "text": "He added that India’s workforce offered significant potential to support enterprise-level AI deployment, both in India and overseas."
+    },
+    {
+        "instruction": "What does the speaker think IT and ITES companies should focus on?",
+        "input": "",
+        "output": "creating solutions and applications",
+        "text": "I think IT, ITES companies, including those that are operating in Tamil Nadu, need to pivot from creating just the software to actually creating solutions and applications which they can then deploy at the enterprise level and in various enterprises around the world,"
+    },
+    {
+        "instruction": "What level of deployment does the speaker think IT and ITES companies should aim for?",
+        "input": "",
+        "output": "enterprise level",
+        "text": "I think IT, ITES companies, including those that are operating in Tamil Nadu, need to pivot from creating just the software to actually creating solutions and applications which they can then deploy at the enterprise level and in various enterprises around the world,"
+    },
+    {
+        "instruction": "What is the potential benefit of India's workforce for enterprise-level AI deployment?",
+        "input": "",
+        "output": "significant potential",
+        "text": "He added that India’s workforce offered significant potential to support enterprise-level AI deployment, both in India and overseas."
+    },
+    {
+        "instruction": "How much smaller is the BGMI Air compared to the original BGMI?",
+        "input": "",
+        "output": "65% smaller",
+        "text": "Part of the BGMI, the BGMI Air claims to be 65% smaller than the original title, takes 10% lesser time to load and 20% shorter pre-match loading time."
+    },
+    {
+        "instruction": "What is the approximate size of the BGMI Air player downloads before login?",
+        "input": "",
+        "output": "1.03 GB",
+        "text": "BGMI Air player downloads about 1.03 GB before login, against about 2.98 GB for BGMI on its lightest pack."
+    },
+    {
+        "instruction": "What is the feature of full cross-play in BGMI Air?",
+        "input": "",
+        "output": "BGMI and BGMI Air players matchmake into the same matches on the same maps",
+        "text": "It also offers full cross-play which means BGMI and BGMI Air players matchmake into the same matches on the same maps, so squads no longer split because one member’s phone cannot hold BGMI."
+    },
+    {
+        "instruction": "What is the benefit of having the Simplified Lobby in BGMI Air?",
+        "input": "",
+        "output": "Built for speed and focus",
+        "text": "BGMI Air opens in a Simplified Lobby built for speed and focus."
+    },
+    {
+        "instruction": "Can players choose which maps to keep on their phone in BGMI Air?",
+        "input": "",
+        "output": "Yes, they can choose which maps from Arena, Battle Royale and World of Wonder to keep on the phone",
+        "text": "Players can choose which maps from Arena, Battle Royale and World of Wonder to keep on the phone, and can delete content down to individual outfits."
+    },
+    {
+        "instruction": "What happens to progress made on BGMI Air when a player gets a new phone?",
+        "input": "",
+        "output": "It carries over to BGMI on the same account",
+        "text": "Progress made on BGMI Air carries over to BGMI on the same account, so players can sharpen their game today and move to the full BGMI experience when they get a new phone."
+    },
+    {
+        "instruction": "How many pre-registrations has BGMI Air received so far?",
+        "input": "",
+        "output": "More than 17 million",
+        "text": "BGMI Air claims more than 17 million pre-registrations, up from 10 million in mid-October."
+    },
+    {
+        "instruction": "What is the role of researchers in building community relationships?",
+        "input": "",
+        "output": "Researchers play a crucial role in building community relationships through trust, negotiation, and accountability.",
+        "text": "For instance, the first author, as a young researcher from Dhakuakhana – a sub-region in Lakhimpur district of Assam known for muga silk – has received many emails from researchers who come across her work through conference presentations, the sumoni walk that she organises, or social media."
+    },
+    {
+        "instruction": "What is the role of researchers in building trust with community members?",
+        "input": "",
+        "output": "Researchers play a crucial role in building trust with community members through trust, negotiation, and accountability.",
+        "text": "As local India-based researchers, we build relationships with community members through trust, negotiation, and accountability. But this work is often rendered invisible by researchers who are reluctant to visit the field and the people."
+    },
+    {
+        "instruction": "What is the name of the company founded by Elon Musk in 2002?",
+        "input": "",
+        "output": "SpaceX",
+        "text": "Musk founded SpaceX in 2002 to cut the cost of reaching space and one day bring humans to Mars,"
+    },
+    {
+        "instruction": "Which AI companies have paused their AI-powered cryptography research at the request of the NSA?",
+        "input": "",
+        "output": "Alphabet’s Google, OpenAI and Anthropic.",
+        "text": "Alphabet’s Google, OpenAI and Anthropic already have paused AI-powered cryptography research at the request of the NSA, the sources said."
+    },
+    {
+        "instruction": "What is the proposed requirement that the NSA get a first look at any significant findings in AI-backed code-breaking work?",
+        "input": "",
+        "output": "A requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work.",
+        "text": "As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said."
+    },
+    {
+        "instruction": "What is the name of the cybersecurity expert who said the NSA's effort to nationalize AI-enabled encryption research is doomed to failure?",
+        "input": "",
+        "output": "Christopher Soghoian",
+        "text": "Independent cybersecurity expert Christopher Soghoian said the NSA’s effort is doomed to failure because foreign AI companies would freely carry out the research Americans could not."
+    },
+    {
+        "instruction": "What is Google Maps?",
+        "input": "",
+        "output": "a web-mapping platform that is utilised by many consumers on a daily basis, and was created by Google",
+        "text": "It is a web-mapping platform that is utilised by many consumers on a daily basis, and was created by Google."
+    },
+    {
+        "instruction": "What methods does Google Maps use to detect traffic?",
+        "input": "",
+        "output": "history, real-time information sensors, and machine-learning",
+        "text": "Well, there are many ways it does it, but three methods stand out from the rest. History, real-time information sensors, and machine-learning."
+    },
+    {
+        "instruction": "What is the principle behind Google Maps' traffic detection?",
+        "input": "",
+        "output": "learning from the past can help you make decisions for the future",
+        "text": "This principle is also utilised by Google Maps when detecting traffic within the multiple pathways to your destination."
+    },
+    {
+        "instruction": "What type of data is used by Google Maps to predict traffic flow?",
+        "input": "",
+        "output": "GPS information on speed, direction, and location",
+        "text": "GPS information on speed, direction, and location is all sent to Google Maps, which uses it to predict traffic flow."
+    },
+    {
+        "instruction": "What technology is used to transfer wireless data to Google Maps?",
+        "input": "",
+        "output": "Radar and infrared technology",
+        "text": "Radar and infrared technology are used to transfer wireless data to the server."
+    },
+    {
+        "instruction": "What type of machine learning architecture does the app use to create a complex interconnected structure of road networks and traffic signals?",
+        "input": "",
+        "output": "Graph Neural Networks",
+        "text": "Ever since it acquired DeepMind, the app uses Graph Neural Networks, a machine-learning architecture, to create a complex interconnected structure of road networks and traffic signals."
+    },
+    {
+        "instruction": "What are some external factors that affect the predictions made by the app?",
+        "input": "",
+        "output": "weather, road blocks, accidents, etc.",
+        "text": "These predictions are affected by many external factors like weather, road blocks, accidents, etc."
+    },
+    {
+        "instruction": "What happened to a young aspirant from Gorakhpur who was selected for an appointment?",
+        "input": "",
+        "output": "The candidate had cleared the written examination as well as the physical test, and his name figured in the final selection list, but he was denied an appointment letter.",
+        "text": "Recalling an incident involving a young aspirant from Gorakhpur before 2017, Mr. Adityanath said the candidate had cleared the written examination as well as the physical test, and his name figured in the final selection list, but he was denied an appointment letter."
+    },
+    {
+        "instruction": "Who is the Chief Minister of Uttar Pradesh?",
+        "input": "",
+        "output": "Yogi Adityanath",
+        "text": "Uttar Pradesh Chief Minister Yogi Adityanath said on Monday that the recruitment process under previous regimes was plagued by irregularities and followed the "
+    },
+    {
+        "instruction": "What is the number of candidates selected for the Irrigation and Water Resources Department?",
+        "input": "",
+        "output": "1,398",
+        "text": "Addressing a programme here to distribute appointment letters to 1,398 candidates selected for the Irrigation and Water Resources Department,"
+    },
+    {
+        "instruction": "What is the number of junior assistants among the 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission?",
+        "input": "",
+        "output": "1,220",
+        "text": "The appointment letters were distributed to 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission and included 1,220 junior assistants and 178 assistant storekeepers."
+    },
+    {
+        "instruction": "How many additional candidates were selected for appointment letters?",
+        "input": "",
+        "output": "nearly one lakh",
+        "text": "Mr. Adityanath also asked the newly selected candidates whether they had needed any recommendation or influence during the recruitment process. The selection process for nearly one lakh additional candidates had been completed or was at different stages of verification."
+    },
+    {
+        "instruction": "What is the total number of junior assistants selected?",
+        "input": "",
+        "output": "1,220",
+        "text": "The appointment letters were distributed to 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission and included 1,220 junior assistants and 178 assistant storekeepers."
+    },
+    {
+        "instruction": "What is the number of assistant storekeepers selected?",
+        "input": "",
+        "output": "178",
+        "text": "The appointment letters were distributed to 1,398 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission and included 1,220 junior assistants and 178 assistant storekeepers."
+    },
+    {
+        "instruction": "What percentage of people in metropolitan areas had a current mental disorder according to the National Mental Health Survey-2 (NMHS-2)?",
+        "input": "",
+        "output": "14.7%",
+        "text": "The first survey, NMHS 2015-16, found 14.7% of people in metropolitan areas had a current mental disorder."
+    },
+    {
+        "instruction": "What is the recommended amount of open space per person in India's urban development guidelines?",
+        "input": "",
+        "output": "10-12 sqm",
+        "text": "India's urban development guidelines recommended 10-12 sqm of open space per person."
     }
 ]
