@@ -8,11 +8,12 @@ from datetime import datetime
 # --------------------------------
 # 1. Configuration
 # --------------------------------
+
 BASE_DIR = Path(__file__).resolve().parent
 
-INPUT_FILE = BASE_DIR / "article_urls_tech.json"
-
+INPUT_FILE = BASE_DIR / "article_urls_indiaai_all.json"
 OUTPUT_FILE = BASE_DIR / "scraped_articles.json"
+
 
 # --------------------------------
 # 2. Load article URLs
@@ -24,7 +25,7 @@ def load_article_urls():
         articles = json.load(file)
 
     if not isinstance(articles, list):
-        raise ValueError("article_urls.json must contain a JSON list.")
+        raise ValueError("Input JSON must contain a list.")
 
     urls = []
     seen = set()
@@ -37,7 +38,6 @@ def load_article_urls():
         url = article.get("url")
 
         if url and url not in seen:
-
             urls.append(url)
             seen.add(url)
 
@@ -47,7 +47,7 @@ def load_article_urls():
 
 
 # --------------------------------
-# 3. Scrape article
+# 3. Scrape individual article
 # --------------------------------
 
 def scrape_article(url):
@@ -70,11 +70,10 @@ def scrape_article(url):
     if not article_text:
         raise ValueError("Unable to extract article text.")
 
-    # Extract article metadata
+    # Extract metadata
     metadata = trafilatura.extract_metadata(downloaded)
 
     title = metadata.title if metadata else None
-
     date = metadata.date if metadata else None
 
     print("Article extracted successfully.")
@@ -90,12 +89,33 @@ def scrape_article(url):
 
 
 # --------------------------------
-# 4. Save JSON
+# 4. Load existing scraped data
 # --------------------------------
 
-def save_json(filename, data):
+def load_existing_data():
 
-    with open(filename, "w", encoding="utf-8") as file:
+    if OUTPUT_FILE.exists() and OUTPUT_FILE.stat().st_size > 0:
+
+        with open(OUTPUT_FILE, "r", encoding="utf-8") as file:
+            results = json.load(file)
+
+        if not isinstance(results, list):
+            raise ValueError("Output JSON must contain a list.")
+
+        print("Existing records loaded:", len(results))
+
+        return results
+
+    return []
+
+
+# --------------------------------
+# 5. Save JSON
+# --------------------------------
+
+def save_json(data):
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
 
         json.dump(
             data,
@@ -106,26 +126,40 @@ def save_json(filename, data):
 
 
 # --------------------------------
-# 5. Complete scraping pipeline
+# 6. Main scraping pipeline
 # --------------------------------
 
 def main():
 
     article_urls = load_article_urls()
 
-    # Load previously scraped articles
-    # This allows the script to resume after interruption.
+    results = load_existing_data()
 
-    if OUTPUT_FILE.exists():
+    # Remove duplicate records already present in output.
+    # Prefer successful records over failed records.
 
-        with open(OUTPUT_FILE, "r", encoding="utf-8") as file:
-            results = json.load(file)
+    unique_results = {}
 
-    else:
+    for item in results:
 
-        results = []
+        url = item.get("url")
+
+        if not url:
+            continue
+
+        if url not in unique_results:
+            unique_results[url] = item
+
+        elif (
+            item.get("status") == "success"
+            and unique_results[url].get("status") != "success"
+        ):
+            unique_results[url] = item
+
+    results = list(unique_results.values())
 
     # Identify successfully scraped URLs
+
     completed_urls = {
         item["url"]
         for item in results
@@ -134,34 +168,43 @@ def main():
 
     total_articles = len(article_urls)
 
+    print("\nAlready completed:", len(completed_urls))
+    print("Remaining articles:", total_articles - len(completed_urls))
+
+    # Process articles
+
     for index, url in enumerate(article_urls, start=1):
 
         print("\n" + "=" * 60)
-
         print(f"ARTICLE {index}/{total_articles}")
-
         print(url)
-
         print("=" * 60)
 
-        # Skip already scraped articles
+        # Skip previously successful articles
+
         if url in completed_urls:
 
             print("Already scraped. Skipping.")
-
             continue
 
         try:
 
             article_data = scrape_article(url)
 
+            # Add successful result
+
             results.append(article_data)
+
+            completed_urls.add(url)
 
             print("Saved successfully.")
 
         except Exception as error:
 
             print("Scraping failed:", error)
+
+            # Store failure information.
+            # Failed URLs will be retried in the next run.
 
             results.append({
                 "url": url,
@@ -174,22 +217,24 @@ def main():
             })
 
         # Save progress after every article
-        save_json(OUTPUT_FILE, results)
 
-        print("\nTotal processed:", len(results))
+        save_json(results)
 
-        print(
-            "Successfully scraped:",
-            sum(1 for item in results if item.get("status") == "success")
+        successful = sum(
+            1 for item in results
+            if item.get("status") == "success"
         )
 
-        print(
-            "Failed:",
-            sum(1 for item in results if item.get("status") == "failed")
+        failed = sum(
+            1 for item in results
+            if item.get("status") == "failed"
         )
+
+        print("\nSuccessfully scraped:", successful)
+        print("Failed:", failed)
 
     # --------------------------------
-    # 6. Final results
+    # 7. Final summary
     # --------------------------------
 
     successful = sum(
@@ -203,24 +248,19 @@ def main():
     )
 
     print("\n" + "=" * 60)
-
     print("WEB SCRAPING COMPLETED")
-
     print("=" * 60)
 
     print("Total URLs:", total_articles)
-
     print("Successfully scraped:", successful)
-
     print("Failed:", failed)
 
     print("\nOutput file:", OUTPUT_FILE)
 
 
 # --------------------------------
-# 7. Run program
+# 8. Run program
 # --------------------------------
 
 if __name__ == "__main__":
-
     main()
